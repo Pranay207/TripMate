@@ -13,7 +13,7 @@ export default function TripsScreen() {
       </ThemedText>
 
       <ThemedText>
-        You haven't planned any trips yet.
+        You haven&apos;t planned any trips yet.
         Start exploring and plan your next adventure!
       </ThemedText>
     </ThemedView>

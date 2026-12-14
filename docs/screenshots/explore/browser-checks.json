@@ -1,0 +1,143 @@
+{
+  "categories": [
+    {
+      "category": "Hotels",
+      "count": 2,
+      "cards": [
+        "The Harbor House, Hotel, Harbor Quarter",
+        "Moorland Stay, Hotel, Garden District"
+      ]
+    },
+    {
+      "category": "Restaurants",
+      "count": 2,
+      "cards": [
+        "Juniper Table, Restaurant, Market District",
+        "Little Lantern Kitchen, Restaurant, Lantern Lane"
+      ]
+    },
+    {
+      "category": "Cafes",
+      "count": 2,
+      "cards": [
+        "Morning Light Cafe, Cafe, Old Town",
+        "The Corner Cup, Cafe, Station Quarter"
+      ]
+    },
+    {
+      "category": "Attractions",
+      "count": 2,
+      "cards": [
+        "Skyline Lookout, Attraction, North Ridge",
+        "Old Town Walkway, Attraction, Old Town"
+      ]
+    },
+    {
+      "category": "Parks",
+      "count": 2,
+      "cards": [
+        "Willow Garden, Park, West Quarter",
+        "Riverside Green, Park, River District"
+      ]
+    },
+    {
+      "category": "Museums",
+      "count": 2,
+      "cards": [
+        "The Atlas Gallery of Stories and Everyday Things, Museum, Arts Quarter",
+        "City Memory Museum, Museum, Civic Quarter"
+      ]
+    }
+  ],
+  "viewportChecks": [
+    {
+      "height": 800,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "height": 800,
+      "scrollWidth": 360,
+      "width": 360
+    },
+    {
+      "height": 800,
+      "scrollWidth": 800,
+      "width": 800
+    }
+  ],
+  "interactions": [
+    "Case-insensitive trimmed name search combines with category filtering",
+    "Clearing search preserves the active Hotels category",
+    "Unknown search shows an empty state; Reset filters restores all 12 places"
+  ],
+  "navigation": [
+    {
+      "tab": "Home",
+      "path": "/",
+      "content": [
+        "- generic: TripMate",
+        "- generic: Your journey starts here.",
+        "- generic: Welcome to TripMate!",
+        "- generic: Discover new destinations, plan your trips, and save your favourite places."
+      ]
+    },
+    {
+      "tab": "My Trips",
+      "path": "/trips",
+      "content": [
+        "- generic: My Trips",
+        "- generic: Your journeys, all in one place.",
+        "- generic: You haven't planned any trips yet. Start exploring and plan your next adventure!"
+      ]
+    },
+    {
+      "tab": "Saved Places",
+      "path": "/saved",
+      "content": [
+        "- generic: Saved Places",
+        "- generic: Your favourite destinations.",
+        "- generic: Places you save while exploring will appear here."
+      ]
+    },
+    {
+      "tab": "Profile",
+      "path": "/profile",
+      "content": [
+        "- generic: My Profile",
+        "- generic: Your TripMate account.",
+        "- generic: Your personal information and account settings will appear here."
+      ]
+    },
+    {
+      "tab": "Explore",
+      "path": "/explore",
+      "content": [
+        "- generic: YOUR NEXT LITTLE ADVENTURE",
+        "- heading \"Explore places\" [level=1]",
+        "- generic: Find a new corner. Make it a favorite.",
+        "- textbox \"Search places by name\":",
+        "- button \"Filter by All\":"
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "state": "loading",
+      "method": "Temporary local loader held pending; source restored before commit"
+    },
+    {
+      "state": "error/retry",
+      "method": "Temporary local loader rejected once, then returned sample data",
+      "result": "Try again restored all 12 places"
+    }
+  ],
+  "detailsNavigation": {
+    "path": "/place/sample-atlas-gallery",
+    "expectedPath": "/place/sample-atlas-gallery",
+    "contract": "https://github.com/opencodeiiita/TripMate/issues/57#issuecomment-7703656719",
+    "limitation": "Maintainer requested navigation preparation only; the destination screen is a separate issue and currently shows the router unmatched screen."
+  },
+  "console": [],
+  "environment": "Expo SDK 58 local web development server; no Android/iOS device test"
+}
