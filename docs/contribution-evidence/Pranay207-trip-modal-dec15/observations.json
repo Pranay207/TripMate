@@ -1,0 +1,246 @@
+{
+  "head": "bb5842f6e3bc7b6b23830b06a22d43c55a1cc1eb",
+  "runtime": "Unmodified production Expo Web build in the in-app Chromium browser",
+  "route": "/trips",
+  "trip": "Kyoto & Nara Escape",
+  "desktop": {
+    "buttons": [
+      {
+        "label": "Close trip details",
+        "rect": {
+          "bottom": 109.83333587646484,
+          "height": 35,
+          "left": 860,
+          "right": 895,
+          "top": 74.83333587646484,
+          "width": 35,
+          "x": 860,
+          "y": 74.83333587646484
+        }
+      },
+      {
+        "label": "Explore places \u2192",
+        "rect": {
+          "bottom": 636.1666679382324,
+          "height": 40.66666793823242,
+          "left": 394,
+          "right": 536.875,
+          "top": 595.5,
+          "width": 142.875,
+          "x": 394,
+          "y": 595.5
+        }
+      },
+      {
+        "label": "Saved places",
+        "rect": {
+          "bottom": 636.1666679382324,
+          "height": 40.66666793823242,
+          "left": 546.875,
+          "right": 657.8229217529297,
+          "top": 595.5,
+          "width": 110.94792175292967,
+          "x": 546.875,
+          "y": 595.5
+        }
+      }
+    ],
+    "documentScrollY": 0,
+    "panel": {
+      "bottom": 660.1667098999023,
+      "height": 600.3333740234375,
+      "left": 370,
+      "right": 910,
+      "top": 59.83333587646485,
+      "width": 540,
+      "x": 370,
+      "y": 59.83333587646485
+    },
+    "scrollableDescendants": [],
+    "viewport": {
+      "height": 720,
+      "width": 1280
+    }
+  },
+  "phone360x640": {
+    "buttons": [
+      {
+        "label": "Close trip details",
+        "rect": {
+          "bottom": 29.5,
+          "height": 35,
+          "left": 290,
+          "right": 325,
+          "top": -5.5,
+          "width": 35,
+          "x": 290,
+          "y": -5.5
+        }
+      },
+      {
+        "label": "Explore places \u2192",
+        "rect": {
+          "bottom": 636.5000419616699,
+          "height": 40.66666793823242,
+          "left": 44,
+          "right": 186.875,
+          "top": 595.8333740234375,
+          "width": 142.875,
+          "x": 44,
+          "y": 595.8333740234375
+        }
+      },
+      {
+        "label": "Saved places",
+        "rect": {
+          "bottom": 636.5000419616699,
+          "height": 40.66666793823242,
+          "left": 196.875,
+          "right": 307.8229217529297,
+          "top": 595.8333740234375,
+          "width": 110.94792175292967,
+          "x": 196.875,
+          "y": 595.8333740234375
+        }
+      }
+    ],
+    "documentScrollY": 0,
+    "panel": {
+      "bottom": 660.5,
+      "height": 681,
+      "left": 20,
+      "right": 340,
+      "top": -20.5,
+      "width": 320,
+      "x": 20,
+      "y": -20.5
+    },
+    "scrollableDescendants": [],
+    "viewport": {
+      "height": 640,
+      "width": 360
+    }
+  },
+  "phone320x568BeforeScroll": {
+    "buttons": [
+      {
+        "label": "Close trip details",
+        "rect": {
+          "bottom": -41.16667175292969,
+          "height": 35,
+          "left": 250,
+          "right": 285,
+          "top": -76.16667175292969,
+          "width": 35,
+          "x": 250,
+          "y": -76.16667175292969
+        }
+      },
+      {
+        "label": "Explore places \u2192",
+        "rect": {
+          "bottom": 584.5000228881836,
+          "height": 39.33333587646485,
+          "left": 44,
+          "right": 186.875,
+          "top": 545.1666870117188,
+          "width": 142.875,
+          "x": 44,
+          "y": 545.1666870117188
+        }
+      },
+      {
+        "label": "Saved places",
+        "rect": {
+          "bottom": 635.1666679382324,
+          "height": 40.66666793823242,
+          "left": 44,
+          "right": 154.9479217529297,
+          "top": 594.5,
+          "width": 110.94792175292967,
+          "x": 44,
+          "y": 594.5
+        }
+      }
+    ],
+    "documentScrollY": 0,
+    "panel": {
+      "bottom": 659.1667022705078,
+      "height": 750.3333740234375,
+      "left": 20,
+      "right": 300,
+      "top": -91.16667175292967,
+      "width": 280,
+      "x": 20,
+      "y": -91.16667175292967
+    },
+    "scrollableDescendants": [],
+    "viewport": {
+      "height": 568,
+      "width": 320
+    }
+  },
+  "phone320x568AfterScroll": {
+    "buttons": [
+      {
+        "label": "Close trip details",
+        "rect": {
+          "bottom": -41.16667175292969,
+          "height": 35,
+          "left": 250,
+          "right": 285,
+          "top": -76.16667175292969,
+          "width": 35,
+          "x": 250,
+          "y": -76.16667175292969
+        }
+      },
+      {
+        "label": "Explore places \u2192",
+        "rect": {
+          "bottom": 584.5000228881836,
+          "height": 39.33333587646485,
+          "left": 44,
+          "right": 186.875,
+          "top": 545.1666870117188,
+          "width": 142.875,
+          "x": 44,
+          "y": 545.1666870117188
+        }
+      },
+      {
+        "label": "Saved places",
+        "rect": {
+          "bottom": 635.1666679382324,
+          "height": 40.66666793823242,
+          "left": 44,
+          "right": 154.9479217529297,
+          "top": 594.5,
+          "width": 110.94792175292967,
+          "x": 44,
+          "y": 594.5
+        }
+      }
+    ],
+    "documentScrollY": 0,
+    "panel": {
+      "bottom": 659.1667022705078,
+      "height": 750.3333740234375,
+      "left": 20,
+      "right": 300,
+      "top": -91.16667175292967,
+      "width": 280,
+      "x": 20,
+      "y": -91.16667175292967
+    },
+    "scrollableDescendants": [],
+    "viewport": {
+      "height": 568,
+      "width": 320
+    }
+  },
+  "scrollAction": "One downward page scroll over the visible description at viewport coordinate (160,350)",
+  "console": [],
+  "viewportOverrideReset": true,
+  "nativeAndroidOrIOSRun": false
+}

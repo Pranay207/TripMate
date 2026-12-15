@@ -1,0 +1,68 @@
+Using src/app as the root directory for Expo Router.
+React Compiler enabled
+Starting Metro Bundler
+
+Server rendering is enabled. Learn more: https://docs.expo.dev/router/web/server-rendering/
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:32696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+λ Bundled 14035ms node_modules\expo\node_modules\@expo\cli\node_modules\@expo\router-server\node\render.js (1271 modules)
+Web Bundled 15746ms node_modules\expo-router\entry.js (1237 modules)
+λ Bundled 424ms node_modules\expo\node_modules\@expo\cli\node_modules\@expo\router-server\node\render.js (1 module)
+
+› Assets (27):
+assets\images\expo-logo.5ee5db91d59518c45ebcc99a2f5afc57.png (3.3KB)
+assets\images\logo-glow.dbca075a49dc45e550c5d2e3e9601039.png (332KB)
+assets\images\places\attraction.d8a99d81befab3e179a07a9b59b72f63.jpg (153KB)
+assets\images\places\cafe.157f0466685ec53d77654bbcaf3ef22d.jpg (82KB)
+assets\images\places\hotel.778e00d781a413167e50a3d107478654.jpg (142KB)
+assets\images\places\museum.10fa49b399f1da8bd8fe336cf5cdda6b.jpg (119KB)
+assets\images\places\park.9531f4ac9d03cfa7d5fa8cf1c4f00106.jpg (221KB)
+assets\images\places\restaurant.6d05029d4012574bfc2482609d527614.jpg (149KB)
+node_modules\@expo-google-fonts\material-symbols\400Regular\MaterialSymbols_400Regular.972c2d6e182c5214d505d77c956b49f0.ttf (976KB)
+node_modules\expo-router\assets\arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png (9.5KB)
+node_modules\expo-router\assets\error.d1ea1496f9057eb392d5bbf3732a61b7.png (469B)
+node_modules\expo-router\assets\file.19eeb73b9593a38f8e9f418337fc7d10.png (138B)
+node_modules\expo-router\assets\forward.d8b800c443b8972542883e0b9de2bdc6.png (188B)
+node_modules\expo-router\assets\pkg.ab19f4cbc543357183a20571f68380a3.png (364B)
+node_modules\expo-router\assets\react-navigation\elements\back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png (653B)
+node_modules\expo-router\assets\react-navigation\elements\back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png (207B)
+node_modules\expo-router\assets\react-navigation\elements\clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png (4 variations | 425B)
+node_modules\expo-router\assets\react-navigation\elements\close-icon.808e1b1b9b53114ec2838071a7e6daa7.png (4 variations | 235B)
+node_modules\expo-router\assets\react-navigation\elements\search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png (928B)
+node_modules\expo-router\assets\sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png (465B)
+node_modules\expo-router\assets\unmatched.20e71bdf79e3a97bf55fd9e164041578.png (4.8KB)
+
+› web bundles (13):
+_expo/server/render.js (2.4MB)
+_expo/server/render.js.map (3MB)
+_expo/static/css/animated-icon.module-eec65aa47fc61787231f45ae14d688f6.css (121B)
+_expo/static/css/global-87fd0564cfa78f37afcb8d7603e15d75.css (397B)
+_expo/static/js/web/__common-a66810ac33ba06f3c0f6bca2db38d8f8.js (786KB)
+_expo/static/js/web/__expo-metro-runtime-58e8f654586b3f72ac39054d221562bd.js (9.9KB)
+_expo/static/js/web/_layout-93534547578b795d74c45c967d0be105.js (26KB)
+_expo/static/js/web/entry-ab65ce271200a31f319ccf9173c92f8b.js (1.1MB)
+_expo/static/js/web/explore-ff19e195c00b702f1dfd95d2b7c74374.js (19KB)
+_expo/static/js/web/index-8dd4adb3c38727f20d42a595ea65ef18.js (20KB)
+_expo/static/js/web/profile-f1c082783a304d3e3111afdc20c60a37.js (127KB)
+_expo/static/js/web/saved-291f8fb14dd311e5165ec8f2bc051456.js (7.8KB)
+_expo/static/js/web/trips-109064254c419197ffef6a5e0d19e592.js (31KB)
+
+› Files (2):
+_expo/routes.json (3.1KB)
+favicon.ico (15KB)
+
+Exported: dist

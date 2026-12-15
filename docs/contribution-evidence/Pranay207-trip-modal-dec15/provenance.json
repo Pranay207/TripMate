@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "upstream_head": "bb5842f6e3bc7b6b23830b06a22d43c55a1cc1eb",
+  "runtime": "Unmodified production Expo Web build in the in-app Chromium browser",
+  "application_source_changed": false,
+  "locked_dependency_versions_changed_by_lint": 0,
+  "commands": {
+    "install": "npm ci",
+    "export": "npx expo export --platform web",
+    "serve": "npx expo serve --port 4198",
+    "typecheck": "npx tsc --noEmit",
+    "lint": "npx expo lint"
+  },
+  "outcomes": {
+    "install": 0,
+    "export": 0,
+    "typecheck": 2,
+    "lint_with_temporary_auto_configuration": 1
+  },
+  "viewport_override_reset": true,
+  "native_android_ios_tested": false,
+  "files": {
+    "README.md": {
+      "bytes": 3524,
+      "sha256": "f2f605149107c5e5ba4fab77a492dbf8db86bfacd024dbff7922cf42d402ebf0"
+    },
+    "observations.json": {
+      "bytes": 5764,
+      "sha256": "ee53ce5db1f956e8ffe519330e5a0712bed878ac13279ee72fb961d0ab33e3c5"
+    },
+    "desktop.jpg": {
+      "bytes": 98084,
+      "sha256": "dce7070940328e52e471afbf0a6969125d08625f37b50b04fcd00eaa3de94392"
+    },
+    "phone-360x640.jpg": {
+      "bytes": 47115,
+      "sha256": "fabccd93a763e42cfd35aec960872cc08ebe032686101fa7d6f1ef66e93f345c"
+    },
+    "phone-320x568-before.jpg": {
+      "bytes": 34044,
+      "sha256": "202dea310d1b1170ecd8633ab4ee2e64f1405f441528c700835cb67021f08fca"
+    },
+    "phone-320x568-after-scroll.jpg": {
+      "bytes": 34044,
+      "sha256": "202dea310d1b1170ecd8633ab4ee2e64f1405f441528c700835cb67021f08fca"
+    },
+    "web-export.log": {
+      "bytes": 4722,
+      "sha256": "3ad541d57c11bdd76c8e8e0cf5b2dbb80a5f92bc0af79d41e3d7ff96a715e374"
+    },
+    "typecheck.log": {
+      "bytes": 271,
+      "sha256": "7576697e7333681e821b682f4f4ed362784db3d1d709e113b690e047d757446c"
+    },
+    "lint-attempt.log": {
+      "bytes": 2397,
+      "sha256": "81ab1635c96017084bb03d6f93a582b4cce7f5fa4815661b9057b0b72707dff4"
+    }
+  }
+}

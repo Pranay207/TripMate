@@ -1,0 +1,49 @@
+No ESLint config found. Configuring automatically.
+ESLint is required to lint your project. Installing eslint@^9.0.0,
+eslint-config-expo@~58.0.4
+
+- Installing eslint@^9.0.0, eslint-config-expo@~58.0.4
+› Installing 2 other packages using npm
+- Installing eslint@^9.0.0, eslint-config-expo@~58.0.4
+› Using ~58.0.4 instead of ~58.0.4 for eslint-config-expo because this version was explicitly provided. Packages excluded from dependency validation should be listed in expo.install.exclude in package.json. Learn more: https://docs.expo.dev/more/expo-cli/#configuring-dependency-validation
+- Installing eslint@^9.0.0, eslint-config-expo@~58.0.4
+> npm install
+- Installing eslint@^9.0.0, eslint-config-expo@~58.0.4
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 237 packages, and audited 806 packages in 2m
+
+165 packages are looking for funding
+  run `npm fund` for details
+
+3 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+✔ Installed eslint@^9.0.0, eslint-config-expo@~58.0.4
+
+ESLint has been configured 🎉
+
+
+<local-user>\.codex\worktrees\tripmate-modal-audit\TripMate\src\hooks\use-color-scheme.web.ts
+  11:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+<local-user>\.codex\worktrees\tripmate-modal-audit\TripMate\src\hooks\use-color-scheme.web.ts:11:5
+   9 |
+  10 |   useEffect(() => {
+> 11 |     setHasHydrated(true);
+     |     ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |   }, []);
+  13 |
+  14 |   const colorScheme = useRNColorScheme();  react-hooks/set-state-in-effect
+
+✖ 1 problem (1 error, 0 warnings)
+
